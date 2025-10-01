@@ -243,7 +243,7 @@ public class ServerPlayHandler {
                 projectiles,
                 projectileProps,
                 player.getId(),
-                data);
+                data, true);
 
         PacketHandler.getPlayChannel().sendToNearbyPlayers(
                 () -> LevelLocation.create(player.level(), spawnX, spawnY, spawnZ, radius),

@@ -75,6 +75,7 @@ public class ModTags
         public static final TagKey<EntityType<?>> FLEEING_FROM_GUNS = tag("fleeing_from_guns");
         public static final TagKey<EntityType<?>> AGGRO_FROM_GUNS = tag("aggro_from_guns");
 
+        public static final TagKey<EntityType<?>> DISABLE_BULLET_TRAIL = tag("disable_bullet_trail");
 
         public static final TagKey<EntityType<?>> NONE = tag("none");
         public static final TagKey<EntityType<?>> HEAVY = tag("heavy");

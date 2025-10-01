@@ -419,7 +419,7 @@ public class ShotballProjectileEntity extends ProjectileEntity {
                     bounceArray,
                     projectileProps,
                     player.getId(),
-                    data);
+                    data, false);
 
             double radius = Config.COMMON.network.projectileTrackingRange.get();
             PacketHandler.getPlayChannel().sendToNearbyPlayers(
